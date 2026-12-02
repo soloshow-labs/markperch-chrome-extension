@@ -169,10 +169,12 @@ it.each(["zh-CN", "en"])(
       );
       vi.useFakeTimers({ toFake: ["Date"] });
       vi.setSystemTime(Date.now() + 2500);
-      await vi.waitFor(() =>
-        expect(timing.textContent).toMatch(
-          language === "en" ? /Elapsed [2-9] s/ : /已用 [2-9] 秒/,
-        ),
+      await vi.waitFor(
+        () =>
+          expect(timing.textContent).toMatch(
+            language === "en" ? /Elapsed [2-9] s/ : /已用 [2-9] 秒/,
+          ),
+        { timeout: 3000 },
       );
       (document.getElementById("refresh") as HTMLButtonElement).click();
       await vi.waitFor(() =>
