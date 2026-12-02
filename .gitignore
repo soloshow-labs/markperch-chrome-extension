@@ -1,0 +1,20 @@
+node_modules/
+.output/
+.wxt/
+coverage/
+.DS_Store
+*.local
+.env*
+releases/
+
+# Personal inputs and generated local output must stay outside source exports.
+data/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.crx
+*.pem
+*.key
+backups/
+.tmp/

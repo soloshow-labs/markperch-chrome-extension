@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "MarkPerch · 归签"
+  },
+  "extensionDescription": {
+    "message": "快速找到收藏目录，让每个好网页有所归属。"
+  },
+  "actionTitle": {
+    "message": "归签 · 收藏当前页面"
+  },
+  "openPanel": {
+    "message": "打开归签收藏面板"
+  }
+}

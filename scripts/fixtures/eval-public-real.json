@@ -1,0 +1,1663 @@
+{
+  "schemaVersion": 1,
+  "collectedAt": "2026-11-29T08:20:00.058Z",
+  "sourceFile": "public-seed.html",
+  "seed": 20261129,
+  "excludes": [],
+  "stats": {
+    "totalFolders": 27,
+    "totalBookmarks": 66,
+    "caseCount": 26,
+    "distinctCaseFolders": 20,
+    "skippedDeadCount": 0,
+    "qualitySummary": {
+      "rich": 22,
+      "metaOnly": 4,
+      "titleOnly": 0
+    },
+    "byCategory": {
+      "工程开发": 11,
+      "文档与知识工具": 2,
+      "数据与存储": 5,
+      "设计与图表": 2,
+      "AI 与大模型": 3,
+      "云原生与运维": 3
+    }
+  },
+  "folders": [
+    {
+      "id": "f1",
+      "parentId": "0",
+      "title": "书签栏",
+      "path": "书签栏",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": false,
+      "revision": 1
+    },
+    {
+      "id": "f2",
+      "parentId": "f1",
+      "title": "工程开发",
+      "path": "书签栏 / 工程开发",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f3",
+      "parentId": "f2",
+      "title": "前端框架",
+      "path": "书签栏 / 工程开发 / 前端框架",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f4",
+      "parentId": "f2",
+      "title": "前端构建工具",
+      "path": "书签栏 / 工程开发 / 前端构建工具",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f5",
+      "parentId": "f2",
+      "title": "CSS 与样式",
+      "path": "书签栏 / 工程开发 / CSS 与样式",
+      "index": 2,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f6",
+      "parentId": "f2",
+      "title": "测试与浏览器自动化",
+      "path": "书签栏 / 工程开发 / 测试与浏览器自动化",
+      "index": 3,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f7",
+      "parentId": "f2",
+      "title": "编程语言与运行时",
+      "path": "书签栏 / 工程开发 / 编程语言与运行时",
+      "index": 4,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f8",
+      "parentId": "f2",
+      "title": "后端 Web 框架",
+      "path": "书签栏 / 工程开发 / 后端 Web 框架",
+      "index": 5,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f9",
+      "parentId": "f1",
+      "title": "数据与存储",
+      "path": "书签栏 / 数据与存储",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f10",
+      "parentId": "f9",
+      "title": "关系型数据库",
+      "path": "书签栏 / 数据与存储 / 关系型数据库",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f11",
+      "parentId": "f9",
+      "title": "分析与嵌入式数据库",
+      "path": "书签栏 / 数据与存储 / 分析与嵌入式数据库",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f12",
+      "parentId": "f9",
+      "title": "缓存与消息队列",
+      "path": "书签栏 / 数据与存储 / 缓存与消息队列",
+      "index": 2,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f13",
+      "parentId": "f9",
+      "title": "向量数据库",
+      "path": "书签栏 / 数据与存储 / 向量数据库",
+      "index": 3,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f14",
+      "parentId": "f1",
+      "title": "AI 与大模型",
+      "path": "书签栏 / AI 与大模型",
+      "index": 2,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f15",
+      "parentId": "f14",
+      "title": "本地推理与模型部署",
+      "path": "书签栏 / AI 与大模型 / 本地推理与模型部署",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f16",
+      "parentId": "f14",
+      "title": "AI Agent 与应用框架",
+      "path": "书签栏 / AI 与大模型 / AI Agent 与应用框架",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f17",
+      "parentId": "f14",
+      "title": "开源模型与数据集社区",
+      "path": "书签栏 / AI 与大模型 / 开源模型与数据集社区",
+      "index": 2,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f18",
+      "parentId": "f1",
+      "title": "云原生与运维",
+      "path": "书签栏 / 云原生与运维",
+      "index": 3,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f19",
+      "parentId": "f18",
+      "title": "容器与编排",
+      "path": "书签栏 / 云原生与运维 / 容器与编排",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f20",
+      "parentId": "f18",
+      "title": "可观测性与监控",
+      "path": "书签栏 / 云原生与运维 / 可观测性与监控",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f21",
+      "parentId": "f18",
+      "title": "基础设施与代理网关",
+      "path": "书签栏 / 云原生与运维 / 基础设施与代理网关",
+      "index": 2,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f22",
+      "parentId": "f1",
+      "title": "设计与图表",
+      "path": "书签栏 / 设计与图表",
+      "index": 4,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f23",
+      "parentId": "f22",
+      "title": "原型设计与白板",
+      "path": "书签栏 / 设计与图表 / 原型设计与白板",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f24",
+      "parentId": "f22",
+      "title": "图标与字体资源",
+      "path": "书签栏 / 设计与图表 / 图标与字体资源",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f25",
+      "parentId": "f1",
+      "title": "文档与知识工具",
+      "path": "书签栏 / 文档与知识工具",
+      "index": 5,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f26",
+      "parentId": "f25",
+      "title": "开发文档与参考",
+      "path": "书签栏 / 文档与知识工具 / 开发文档与参考",
+      "index": 0,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    },
+    {
+      "id": "f27",
+      "parentId": "f25",
+      "title": "笔记与静态文档站",
+      "path": "书签栏 / 文档与知识工具 / 笔记与静态文档站",
+      "index": 1,
+      "canAddChildren": true,
+      "canModifySelf": true,
+      "revision": 1
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": "b1",
+      "parentId": "f3",
+      "index": 0,
+      "title": "React",
+      "url": "https://react.dev/"
+    },
+    {
+      "id": "b2",
+      "parentId": "f3",
+      "index": 1,
+      "title": "Vue.js - The Progressive JavaScript Framework",
+      "url": "https://vuejs.org/"
+    },
+    {
+      "id": "b3",
+      "parentId": "f3",
+      "index": 2,
+      "title": "Svelte - Web development for the rest of us",
+      "url": "https://svelte.dev/"
+    },
+    {
+      "id": "b4",
+      "parentId": "f3",
+      "index": 3,
+      "title": "Next.js by Vercel - The React Framework",
+      "url": "https://nextjs.org/"
+    },
+    {
+      "id": "b5",
+      "parentId": "f4",
+      "index": 0,
+      "title": "Vite | Next Generation Frontend Tooling",
+      "url": "https://vite.dev/"
+    },
+    {
+      "id": "b6",
+      "parentId": "f4",
+      "index": 1,
+      "title": "esbuild - An extremely fast bundler for the web",
+      "url": "https://esbuild.github.io/"
+    },
+    {
+      "id": "b7",
+      "parentId": "f4",
+      "index": 2,
+      "title": "Rollup | The JavaScript module bundler",
+      "url": "https://rollupjs.org/"
+    },
+    {
+      "id": "b8",
+      "parentId": "f4",
+      "index": 3,
+      "title": "webpack",
+      "url": "https://webpack.js.org/"
+    },
+    {
+      "id": "b9",
+      "parentId": "f5",
+      "index": 0,
+      "title": "Tailwind CSS - Rapidly build modern websites",
+      "url": "https://tailwindcss.com/"
+    },
+    {
+      "id": "b10",
+      "parentId": "f5",
+      "index": 1,
+      "title": "PostCSS - a tool for transforming CSS with JavaScript",
+      "url": "https://postcss.org/"
+    },
+    {
+      "id": "b11",
+      "parentId": "f5",
+      "index": 2,
+      "title": "Sass: Syntactically Awesome Style Sheets",
+      "url": "https://sass-lang.com/"
+    },
+    {
+      "id": "b12",
+      "parentId": "f6",
+      "index": 0,
+      "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+      "url": "https://playwright.dev/"
+    },
+    {
+      "id": "b13",
+      "parentId": "f6",
+      "index": 1,
+      "title": "Vitest | Next Generation Testing Framework",
+      "url": "https://vitest.dev/"
+    },
+    {
+      "id": "b14",
+      "parentId": "f6",
+      "index": 2,
+      "title": "Puppeteer | Headless Chrome Node.js API",
+      "url": "https://pptr.dev/"
+    },
+    {
+      "id": "b15",
+      "parentId": "f6",
+      "index": 3,
+      "title": "Cypress Testing Frameworks for Javascript",
+      "url": "https://www.cypress.io/"
+    },
+    {
+      "id": "b16",
+      "parentId": "f7",
+      "index": 0,
+      "title": "TypeScript: JavaScript With Syntax For Types",
+      "url": "https://www.typescriptlang.org/"
+    },
+    {
+      "id": "b17",
+      "parentId": "f7",
+      "index": 1,
+      "title": "Rust Programming Language",
+      "url": "https://www.rust-lang.org/"
+    },
+    {
+      "id": "b18",
+      "parentId": "f7",
+      "index": 2,
+      "title": "The Go Programming Language",
+      "url": "https://go.dev/"
+    },
+    {
+      "id": "b19",
+      "parentId": "f7",
+      "index": 3,
+      "title": "Node.js — Run JavaScript Everywhere",
+      "url": "https://nodejs.org/en"
+    },
+    {
+      "id": "b20",
+      "parentId": "f8",
+      "index": 0,
+      "title": "FastAPI",
+      "url": "https://fastapi.tiangolo.com/"
+    },
+    {
+      "id": "b21",
+      "parentId": "f8",
+      "index": 1,
+      "title": "Hono - Web framework built on Web Standards",
+      "url": "https://hono.dev/"
+    },
+    {
+      "id": "b22",
+      "parentId": "f8",
+      "index": 2,
+      "title": "Express - Node.js web application framework",
+      "url": "https://expressjs.com/"
+    },
+    {
+      "id": "b23",
+      "parentId": "f8",
+      "index": 3,
+      "title": "Django: The web framework for perfectionists with deadlines",
+      "url": "https://www.djangoproject.com/"
+    },
+    {
+      "id": "b24",
+      "parentId": "f10",
+      "index": 0,
+      "title": "PostgreSQL: The World's Most Advanced Open Source Relational Database",
+      "url": "https://www.postgresql.org/"
+    },
+    {
+      "id": "b25",
+      "parentId": "f10",
+      "index": 1,
+      "title": "SQLite Home Page",
+      "url": "https://www.sqlite.org/"
+    },
+    {
+      "id": "b26",
+      "parentId": "f10",
+      "index": 2,
+      "title": "MySQL",
+      "url": "https://www.mysql.com/"
+    },
+    {
+      "id": "b27",
+      "parentId": "f11",
+      "index": 0,
+      "title": "DuckDB – An in-process SQL OLAP database management system",
+      "url": "https://duckdb.org/"
+    },
+    {
+      "id": "b28",
+      "parentId": "f11",
+      "index": 1,
+      "title": "ClickHouse: Fast Open-Source OLAP DBMS",
+      "url": "https://clickhouse.com/"
+    },
+    {
+      "id": "b29",
+      "parentId": "f11",
+      "index": 2,
+      "title": "Timescale | PostgreSQL++ for time series and events",
+      "url": "https://www.timescale.com/"
+    },
+    {
+      "id": "b30",
+      "parentId": "f12",
+      "index": 0,
+      "title": "Redis - The Real-time Data Platform",
+      "url": "https://redis.io/"
+    },
+    {
+      "id": "b31",
+      "parentId": "f12",
+      "index": 1,
+      "title": "Apache Kafka",
+      "url": "https://kafka.apache.org/"
+    },
+    {
+      "id": "b32",
+      "parentId": "f12",
+      "index": 2,
+      "title": "RabbitMQ: One broker to queue them all",
+      "url": "https://www.rabbitmq.com/"
+    },
+    {
+      "id": "b33",
+      "parentId": "f12",
+      "index": 3,
+      "title": "NATS.io – Cloud Native, Open Source, High-performance Messaging",
+      "url": "https://nats.io/"
+    },
+    {
+      "id": "b34",
+      "parentId": "f13",
+      "index": 0,
+      "title": "Qdrant - Vector Database",
+      "url": "https://qdrant.tech/"
+    },
+    {
+      "id": "b35",
+      "parentId": "f13",
+      "index": 1,
+      "title": "Milvus | High-Performance Vector Database",
+      "url": "https://milvus.io/"
+    },
+    {
+      "id": "b36",
+      "parentId": "f13",
+      "index": 2,
+      "title": "Chroma - the AI-native open-source embedding database",
+      "url": "https://www.trychroma.com/"
+    },
+    {
+      "id": "b37",
+      "parentId": "f15",
+      "index": 0,
+      "title": "Ollama",
+      "url": "https://ollama.com/"
+    },
+    {
+      "id": "b38",
+      "parentId": "f15",
+      "index": 1,
+      "title": "vLLM — High-throughput LLM serving engine",
+      "url": "https://docs.vllm.ai/en/latest/"
+    },
+    {
+      "id": "b39",
+      "parentId": "f15",
+      "index": 2,
+      "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "b40",
+      "parentId": "f16",
+      "index": 0,
+      "title": "LangChain",
+      "url": "https://www.langchain.com/"
+    },
+    {
+      "id": "b41",
+      "parentId": "f16",
+      "index": 1,
+      "title": "LlamaIndex - Data Framework for LLM Applications",
+      "url": "https://www.llamaindex.ai/"
+    },
+    {
+      "id": "b42",
+      "parentId": "f16",
+      "index": 2,
+      "title": "Model Context Protocol (MCP)",
+      "url": "https://modelcontextprotocol.io/introduction"
+    },
+    {
+      "id": "b43",
+      "parentId": "f17",
+      "index": 0,
+      "title": "Hugging Face – The AI community building the future",
+      "url": "https://huggingface.co/"
+    },
+    {
+      "id": "b44",
+      "parentId": "f17",
+      "index": 1,
+      "title": "PyTorch",
+      "url": "https://pytorch.org/"
+    },
+    {
+      "id": "b45",
+      "parentId": "f17",
+      "index": 2,
+      "title": "scikit-learn: machine learning in Python",
+      "url": "https://scikit-learn.org/stable/"
+    },
+    {
+      "id": "b46",
+      "parentId": "f19",
+      "index": 0,
+      "title": "Kubernetes",
+      "url": "https://kubernetes.io/"
+    },
+    {
+      "id": "b47",
+      "parentId": "f19",
+      "index": 1,
+      "title": "Docker: Accelerated Container Application Development",
+      "url": "https://www.docker.com/"
+    },
+    {
+      "id": "b48",
+      "parentId": "f19",
+      "index": 2,
+      "title": "Helm | The package manager for Kubernetes",
+      "url": "https://helm.sh/"
+    },
+    {
+      "id": "b49",
+      "parentId": "f20",
+      "index": 0,
+      "title": "Prometheus - Monitoring system & time series database",
+      "url": "https://prometheus.io/"
+    },
+    {
+      "id": "b50",
+      "parentId": "f20",
+      "index": 1,
+      "title": "Grafana: The open observability platform",
+      "url": "https://grafana.com/"
+    },
+    {
+      "id": "b51",
+      "parentId": "f20",
+      "index": 2,
+      "title": "OpenTelemetry",
+      "url": "https://opentelemetry.io/"
+    },
+    {
+      "id": "b52",
+      "parentId": "f21",
+      "index": 0,
+      "title": "nginx",
+      "url": "https://nginx.org/"
+    },
+    {
+      "id": "b53",
+      "parentId": "f21",
+      "index": 1,
+      "title": "Caddy - The Ultimate Server with Automatic HTTPS",
+      "url": "https://caddyserver.com/"
+    },
+    {
+      "id": "b54",
+      "parentId": "f21",
+      "index": 2,
+      "title": "Terraform by HashiCorp",
+      "url": "https://www.terraform.io/"
+    },
+    {
+      "id": "b55",
+      "parentId": "f23",
+      "index": 0,
+      "title": "Excalidraw | Hand-drawn look & feel • Collaborative whiteboarding",
+      "url": "https://excalidraw.com/"
+    },
+    {
+      "id": "b56",
+      "parentId": "f23",
+      "index": 1,
+      "title": "Mermaid | Diagramming and charting tool",
+      "url": "https://mermaid.js.org/"
+    },
+    {
+      "id": "b57",
+      "parentId": "f23",
+      "index": 2,
+      "title": "Penpot: The Design Tool for Design & Code Collaboration",
+      "url": "https://penpot.app/"
+    },
+    {
+      "id": "b58",
+      "parentId": "f24",
+      "index": 0,
+      "title": "Lucide - Beautiful & consistent icons",
+      "url": "https://lucide.dev/"
+    },
+    {
+      "id": "b59",
+      "parentId": "f24",
+      "index": 1,
+      "title": "Heroicons - Beautiful hand-crafted SVG icons",
+      "url": "https://heroicons.com/"
+    },
+    {
+      "id": "b60",
+      "parentId": "f24",
+      "index": 2,
+      "title": "Google Fonts",
+      "url": "https://fonts.google.com/"
+    },
+    {
+      "id": "b61",
+      "parentId": "f26",
+      "index": 0,
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/"
+    },
+    {
+      "id": "b62",
+      "parentId": "f26",
+      "index": 1,
+      "title": "DevDocs API Documentation",
+      "url": "https://devdocs.io/"
+    },
+    {
+      "id": "b63",
+      "parentId": "f26",
+      "index": 2,
+      "title": "Can I use... Support tables for HTML5, CSS3, etc",
+      "url": "https://caniuse.com/"
+    },
+    {
+      "id": "b64",
+      "parentId": "f27",
+      "index": 0,
+      "title": "Obsidian - Sharpen your thinking",
+      "url": "https://obsidian.md/"
+    },
+    {
+      "id": "b65",
+      "parentId": "f27",
+      "index": 1,
+      "title": "VitePress | Vite & Vue Powered Static Site Generator",
+      "url": "https://vitepress.dev/"
+    },
+    {
+      "id": "b66",
+      "parentId": "f27",
+      "index": 2,
+      "title": "Docusaurus | Build optimized websites quickly",
+      "url": "https://docusaurus.io/"
+    }
+  ],
+  "cases": [
+    {
+      "id": "real-b21",
+      "bookmark": {
+        "id": "b21",
+        "parentId": "f8",
+        "title": "Hono - Web framework built on Web Standards",
+        "url": "https://hono.dev/",
+        "canonicalUrl": "https://hono.dev/"
+      },
+      "expectedFolderId": "f8",
+      "expectedFolderPath": "书签栏 / 工程开发 / 后端 Web 框架",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "meta-only",
+      "fetchLatencyMs": 1413,
+      "page": {
+        "title": "Hono - Web framework built on Web Standards",
+        "url": "https://hono.dev/",
+        "description": "Web framework built on Web Standards for Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, Node.js, and others. Fast, but not only fast.",
+        "headings": [
+          "Ultrafast & Lightweight"
+        ],
+        "text": "🚀Ultrafast & LightweightThe router RegExpRouter is really fast. The hono/tiny preset is under 14kB. Using only Web Standard APIs.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b64",
+      "bookmark": {
+        "id": "b64",
+        "parentId": "f27",
+        "title": "Obsidian - Sharpen your thinking",
+        "url": "https://obsidian.md/",
+        "canonicalUrl": "https://obsidian.md/"
+      },
+      "expectedFolderId": "f27",
+      "expectedFolderPath": "书签栏 / 文档与知识工具 / 笔记与静态文档站",
+      "topCategory": "文档与知识工具",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1293,
+      "page": {
+        "title": "Obsidian - Sharpen your thinking",
+        "url": "https://obsidian.md/",
+        "description": "The free and flexible app for your private thoughts.",
+        "headings": [
+          "Sharpen your thinking.",
+          "Spark ideas.",
+          "Sync securely.",
+          "Publish instantly.",
+          "It’s your time to shine."
+        ],
+        "text": "Your thoughts are yours.   Obsidian stores notes privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.    Your mind is unique.   With thousands of plugins and themes, you can shape Obsidian to fit your way of thinking.    Your knowledge should last.   Obsidian uses open file formats, so you’re never locked in. You own your data for the long term.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b29",
+      "bookmark": {
+        "id": "b29",
+        "parentId": "f11",
+        "title": "Timescale | PostgreSQL++ for time series and events",
+        "url": "https://www.timescale.com/",
+        "canonicalUrl": "https://www.timescale.com/"
+      },
+      "expectedFolderId": "f11",
+      "expectedFolderPath": "书签栏 / 数据与存储 / 分析与嵌入式数据库",
+      "topCategory": "数据与存储",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 5376,
+      "page": {
+        "title": "Time-Series PostgreSQL at Petabyte Scale",
+        "url": "https://www.timescale.com/",
+        "description": "From the creators of TimescaleDB — the PostgreSQL platform trusted by enterprises processing trillions of metrics daily. Start a free trial or get a demo.",
+        "headings": [
+          "Postgres for sensor and machine data",
+          "Built for the hardest machine-data workloads",
+          "Automatic partitioning",
+          "Row-columnar storage",
+          "Tiered storage",
+          "Lakehouse sync with Tiger Lake",
+          "Time-series functions",
+          "Interface",
+          "Search",
+          "Our partners",
+          "Integrations",
+          "Enterprise-ready"
+        ],
+        "text": "Creators of TimescaleDBFactories, wells, grids, and fleets run on live machine data. Tiger Data keeps it performant and scalable in one Postgres.Trusted by// primitivesBuilt for the hardest machine-data workloadsData grows every second your machines run. Our capabilities let Postgres ingest it fast, store years of it cheaply, and query live and historical data together.Row-columnar storageRow-columnar storageRow storage for writes, columnar storage for analytics, with compression.Tiered storageTiered storageHot data on SSD, colder data on low-cost object storage.Lakehouse sync with Tiger LakeLakehouse sync with Tiger LakeContinuously sync selected Tiger Cloud tables to Apache Iceberg for analytics and machine learning.InterfaceInterfacePostgres-native access via SQL, APIs, CLI, and UI.SearchSearchHybrid retrieval with keywords, vectors, filters, and ranking.Our partnersFrom cloud infrastructure to industrial automation, Tiger Data works where your data already lives.IntegrationsUse Tiger Data with your preferred cloud provider, and the wider Postgres ecosystem.View integrationsEnterprise-readyMeet security and operational requirements of production systems.SecureEncryption at rest and in transit, private networking, and access controls.ReliableHigh availability, automated backups, and point-in-time recovery.CompliantSOC 2 Type II, GDPR support, and enterprise security standards.View securityStart building or migrate today",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b58",
+      "bookmark": {
+        "id": "b58",
+        "parentId": "f24",
+        "title": "Lucide - Beautiful & consistent icons",
+        "url": "https://lucide.dev/",
+        "canonicalUrl": "https://lucide.dev/"
+      },
+      "expectedFolderId": "f24",
+      "expectedFolderPath": "书签栏 / 设计与图表 / 图标与字体资源",
+      "topCategory": "设计与图表",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "meta-only",
+      "fetchLatencyMs": 2310,
+      "page": {
+        "title": "Lucide",
+        "url": "https://lucide.dev/",
+        "description": "Beautiful & consistent icon toolkit made by the community.",
+        "headings": [
+          "Clean & consistent"
+        ],
+        "text": "Clean & consistentDesigned with a strict set of design rules for consistency in style and readability.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b11",
+      "bookmark": {
+        "id": "b11",
+        "parentId": "f5",
+        "title": "Sass: Syntactically Awesome Style Sheets",
+        "url": "https://sass-lang.com/",
+        "canonicalUrl": "https://sass-lang.com/"
+      },
+      "expectedFolderId": "f5",
+      "expectedFolderPath": "书签栏 / 工程开发 / CSS 与样式",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "meta-only",
+      "fetchLatencyMs": 2956,
+      "page": {
+        "title": "Sass: Syntactically Awesome Style Sheets",
+        "url": "https://sass-lang.com/",
+        "description": "Syntactically Awesome Style Sheets",
+        "headings": [
+          "CSS with superpowers",
+          "CSS Compatible",
+          "Feature Rich",
+          "Mature",
+          "Industry Approved",
+          "Large Community",
+          "Frameworks"
+        ],
+        "text": "Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b14",
+      "bookmark": {
+        "id": "b14",
+        "parentId": "f6",
+        "title": "Puppeteer | Headless Chrome Node.js API",
+        "url": "https://pptr.dev/",
+        "canonicalUrl": "https://pptr.dev/"
+      },
+      "expectedFolderId": "f6",
+      "expectedFolderPath": "书签栏 / 工程开发 / 测试与浏览器自动化",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 3221,
+      "page": {
+        "title": "Puppeteer",
+        "url": "https://pptr.dev/",
+        "description": "build",
+        "headings": [
+          "Puppeteer",
+          "Get started | API | FAQ | Contributing | Troubleshooting​",
+          "Installation​",
+          "MCP​",
+          "Example​"
+        ],
+        "text": "Modern package managers (including npm (see the RFC), pnpm, Yarn, Bun, and Deno) block dependency install scripts by default. If the install script is blocked, Puppeteer will not download the browser during installation, leading to runtime errors.You can manually download the required browsers after installation by running:npmYarnpnpmBunnpx puppeteer browsers installAlternatively, you can configure your package manager to allow the install script to run (for example, with npm, by adding \"puppeteer\" to \"allowScripts\" in your package.json).",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b45",
+      "bookmark": {
+        "id": "b45",
+        "parentId": "f17",
+        "title": "scikit-learn: machine learning in Python",
+        "url": "https://scikit-learn.org/stable/",
+        "canonicalUrl": "https://scikit-learn.org/stable"
+      },
+      "expectedFolderId": "f17",
+      "expectedFolderPath": "书签栏 / AI 与大模型 / 开源模型与数据集社区",
+      "topCategory": "AI 与大模型",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 3334,
+      "page": {
+        "title": "scikit-learn: machine learning in Python — scikit-learn 1.9.1 documentation",
+        "url": "https://scikit-learn.org/stable/",
+        "description": "",
+        "headings": [],
+        "text": "Classification  Identifying which category an object belongs to. Applications: Spam detection, image recognition. Algorithms: Gradient boosting, nearest neighbors, random forest, logistic regression, and more...       Examples      Regression  Predicting a continuous-valued attribute associated with an object. Applications: Drug response, stock prices. Algorithms: Gradient boosting, nearest neighbors, random forest, ridge, and more...       Examples      Clustering  Automatic grouping of similar objects into sets. Applications: Customer segmentation, grouping experiment outcomes. Algorithms: k-Means, HDBSCAN, hierarchical clustering, and more...       Examples      Dimensionality reduction  Reducing the number of random variables to consider. Applications: Visualization, increased efficiency. Algorithms: PCA, feature selection, non-negative matrix factorization, and more...       Examples      Model selection  Comparing, validating and choosing parameters and models. Applications: Improved accuracy via parameter tuning. Algorithms: Grid search, cross validation, metrics, and more...       Examples      Preprocessing  Feature extraction and normalization. Applications: Transforming input data such as text for use with machine learning algorithms. Algorithms: Preprocessing, feature extraction, and more...       Examples",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b51",
+      "bookmark": {
+        "id": "b51",
+        "parentId": "f20",
+        "title": "OpenTelemetry",
+        "url": "https://opentelemetry.io/",
+        "canonicalUrl": "https://opentelemetry.io/"
+      },
+      "expectedFolderId": "f20",
+      "expectedFolderPath": "书签栏 / 云原生与运维 / 可观测性与监控",
+      "topCategory": "云原生与运维",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 3125,
+      "page": {
+        "title": "OpenTelemetry",
+        "url": "https://opentelemetry.io/",
+        "description": "The open standard for telemetry",
+        "headings": [
+          "Vendor-neutral instrumentation",
+          "Unified observability signals",
+          "Run anywhere",
+          "Observability Signals",
+          "OpenTelemetry Features",
+          "Auto-instrumentation",
+          "Collector pipeline",
+          "Context propagation",
+          "Multi-language support",
+          "Stable and production-ready",
+          "Open specifications",
+          "The OpenTelemetry Ecosystem"
+        ],
+        "text": "The open standard for telemetryOpenTelemetry is an open source observability framework for cloud native software. It provides a single set of APIs, libraries, agents, and collector services to capture distributed traces and metrics from your application.OpenTelemetry builds upon years of experience from the OpenTracing and OpenCensus projects, combined with best-of-breed ideas and practices from the community.Vendor-neutral instrumentationInstrument your code once using OpenTelemetry APIs and SDKs. Export telemetry data to any observability backend—Jaeger, Prometheus, commercial vendors, or your own solution. Switch backends without touching your application code.Unified observability signalsCorrelate traces, metrics, and logs with shared context that flows through your entire request path. Get a complete picture of your application’s behavior across all components and services.Run anywhereOpenTelemetry is 100% open source and vendor-neutral. Deploy on-premises, in hybrid environments, or across multiple clouds with full flexibility and zero lock-in. Move workloads wherever they matter to you.OpenTelemetry FeaturesAuto-instrumentationGet started in minutes with zero-code instrumentation for popular frameworks and libraries. Automatic instrumentation agents capture traces, metrics, and logs without modifying your source code.Collector pipelineProcess, filter, and route telemetry data with the OpenTelemetry Collector. Deploy as an agent or gateway to receive, process, and export telemetry at scale with 200+ components.Context propagationAutomatically correlate traces across service boundaries. Distributed context flows through your entire request path, connecting logs, metrics, and traces into a unified view.Multi-language supportNative SDKs for 12+ languages including Java, Kotlin, Python, Go, JavaScript, .NET, Ruby, PHP, Rust, C++, Swift, and Erlang. Use your preferred language with first-class OpenTelemetry support.Stable and production-readyTracing and metrics APIs are stable across all major languages. Thousands of organizations run OpenTelemetry in production. Backed by the CNCF and major cloud providers.Open specificationsBuilt on open, vendor-neutral specifications for APIs, SDKs, and the wire protocol (OTLP). Transparent governance under the CNCF ensures long-term stability and community-driven evolution.The OpenTelemetry EcosystemLanguagesCollector ComponentsIntegrationsVendors.Formed through a merger of the OpenTracing and OpenCensus projects.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b39",
+      "bookmark": {
+        "id": "b39",
+        "parentId": "f15",
+        "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "canonicalUrl": "https://github.com/ggml-org/llama.cpp"
+      },
+      "expectedFolderId": "f15",
+      "expectedFolderPath": "书签栏 / AI 与大模型 / 本地推理与模型部署",
+      "topCategory": "AI 与大模型",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2260,
+      "page": {
+        "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "description": "LLM inference in C/C++. Contribute to ggml-org/llama.cpp development by creating an account on GitHub.",
+        "headings": [
+          "llama.cpp",
+          "Description",
+          "Quick start",
+          "Documentation",
+          "Contributing",
+          "Acknowledgements"
+        ],
+        "text": "The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud.    VLM session with llama cli    Llama Chat, the built-in chat app, against llama serve",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b30",
+      "bookmark": {
+        "id": "b30",
+        "parentId": "f12",
+        "title": "Redis - The Real-time Data Platform",
+        "url": "https://redis.io/",
+        "canonicalUrl": "https://redis.io/"
+      },
+      "expectedFolderId": "f12",
+      "expectedFolderPath": "书签栏 / 数据与存储 / 缓存与消息队列",
+      "topCategory": "数据与存储",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "meta-only",
+      "fetchLatencyMs": 3964,
+      "page": {
+        "title": "Redis - Real-time data for agents & apps",
+        "url": "https://redis.io/",
+        "description": "Developers love Redis. Unlock the full potential of the Redis database with Redis Enterprise and start building blazing fast apps.",
+        "headings": [],
+        "text": "",
+        "truncated": false,
+        "mode": "metadata"
+      }
+    },
+    {
+      "id": "real-b5",
+      "bookmark": {
+        "id": "b5",
+        "parentId": "f4",
+        "title": "Vite | Next Generation Frontend Tooling",
+        "url": "https://vite.dev/",
+        "canonicalUrl": "https://vite.dev/"
+      },
+      "expectedFolderId": "f4",
+      "expectedFolderPath": "书签栏 / 工程开发 / 前端构建工具",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2649,
+      "page": {
+        "title": "Vite | Next Generation Frontend Tooling",
+        "url": "https://vite.dev/",
+        "description": "Next Generation Frontend Tooling",
+        "headings": [
+          "The Build Tool for the Web",
+          "Redefining developer experience",
+          "A shared foundation to build upon",
+          "Powering your favorite frameworks and tools",
+          "Loved by the community",
+          "80k+",
+          "80m+",
+          "Free & open source"
+        ],
+        "text": "By Vite is a blazing fast frontend build tool powering the next generation of web applications. Trusted by the world's best software teamsRedefining developer experienceVite makes web development enjoyable again Instant Server Start  On demand source file serving over native ESM, with blazing fast dependency pre-bundling. Lightning Fast HMR Instantly reflect changes as you save, no matter how big your app is. Rich Features Out of the Box TypeScript, JSX, CSS, Workers, WebAssembly... and more just a plugin away. Optimized Build Advanced tree-shaking, built-in minification, fine-grained chunking control powered by Rolldown. A shared foundation to build upon Flexible Plugin System  Vite plugins extends Rollup's well-designed plugin interface with a few extra Vite-specific options. Fully Typed APIDesigned to be built on top of.First class SSR Support It's never been easier to setup custom SSR (Server-Side Rendering), or build your own SSR framework. Continuous ecosystem integration Our CI continuously tests Vite changes against downstream projects, allowing us to improve Vite with stability and confidence. Powering your favorite frameworks and toolsLoved by the community Don't take our word for it - listen to what Vite community members have to say. 80k+ Github Stars 80m+Weekly NPM downloadsI'm loving what Vite enables. We've found building SolidStart that it is less a metaframework but a system of symbiotic Vite plugins. While built with SolidJS in mind, they should scale from our simplest template to opinionated starter. We're building an ecosystem on Vite.Ryan Carniato@RyanCarniatoVite is basically the united nations of JavaScript at this point. I'll be there as a representative of SveltelandiaRich Harris@Rich_HarrisEach and every time I use Vite, I feel a true sense of pure and unbridled joy.David East@_davideastIt's also a great platform to build a framework on since it provides a pluggable dev environment.Community is amazing too.Mark Dalgleish@markdalgleishEvery time I suspect I've hit the bounds of what Vite can do, I end up being wrong.Jason Miller@_developitVite has been a game changer for the industry.David Cramer@zeegI am so excited to see so many great frameworks teaming up on top of vite. So many will benefit. ❤️ to the vite team.Dion Almaer@dalmaerVite is gonna eat the (JavaScript) world.Christoph Nakazawa@cpojerWow, wow, wow, wow, wow, wow, Vite is..... Vite is.... Wow 🤤🤯🙏Nikolaj@lopugitFree & open sourceVite is MIT Licensed and will always be free and open source. This is made possible by our contributors and these companies:Become a Sponsor",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b24",
+      "bookmark": {
+        "id": "b24",
+        "parentId": "f10",
+        "title": "PostgreSQL: The World's Most Advanced Open Source Relational Database",
+        "url": "https://www.postgresql.org/",
+        "canonicalUrl": "https://www.postgresql.org/"
+      },
+      "expectedFolderId": "f10",
+      "expectedFolderPath": "书签栏 / 数据与存储 / 关系型数据库",
+      "topCategory": "数据与存储",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2907,
+      "page": {
+        "title": "PostgreSQL: The world's most advanced open source database",
+        "url": "https://www.postgresql.org/",
+        "description": "The official site for PostgreSQL, the world's most advanced open source database",
+        "headings": [
+          "PostgreSQL: The World's Most Advanced Open Source Relational Database",
+          "New to PostgreSQL?",
+          "Latest Releases",
+          "Upcoming Events",
+          "Mailing Lists",
+          "Learning Opportunities Ahead",
+          "Latest News",
+          "PostgreSQL 19 Released!",
+          "Code of Conduct Committee Seeking New Volunteers",
+          "Announcing the first Distributed E-Maj version.",
+          "PGConf.dev 2027 Call for Proposals is Open",
+          "Nordic PGDay 2027 - Call for Papers & Sponsors!"
+        ],
+        "tags": [
+          "article"
+        ],
+        "text": "The PostgreSQL Global Development Group today announced the release of PostgreSQL 19, the latest version of the world's most advanced open source database.   Mission-critical usage of PostgreSQL continues to rapidly rise, and PostgreSQL 19 responds to this by simplifying both administration and development for these workloads at scale. This release introduces the REPACK (CONCURRENTLY) command so users can optimize tables for their current workload without disruption to ongoing operations. PostgreSQL 19 gives users better control over plan stability and query performance with the new pg_plan_advice extension. Developers will find many delightful features in this release, from support for \"read-your-writes\" consistency on standbys to \"get or create\" behavior that saves a network round trip.   PostgreSQL, an innovative data management system known for its reliability, robustness, and extensibility, benefits from 30 years of open source development from a global developer community and has become the preferred open source relational database for organizations of all sizes.   For the full list of features in PostgreSQL 19, please review the release notes. You can download PostgreSQL 19 from the download page.   For the full press release and translations of the release announcement, please visit the press kit.   19.0 · 2026-11-19 · Notes 18.7 · 2026-11-12 · Notes 17.12 · 2026-11-12 · Notes 16.16 · 2026-11-12 · Notes 15.20 · 2026-11-12 · Notes",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b42",
+      "bookmark": {
+        "id": "b42",
+        "parentId": "f16",
+        "title": "Model Context Protocol (MCP)",
+        "url": "https://modelcontextprotocol.io/introduction",
+        "canonicalUrl": "https://modelcontextprotocol.io/introduction"
+      },
+      "expectedFolderId": "f16",
+      "expectedFolderPath": "书签栏 / AI 与大模型 / AI Agent 与应用框架",
+      "topCategory": "AI 与大模型",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 4285,
+      "page": {
+        "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/introduction",
+        "description": "",
+        "headings": [
+          "What is the Model Context Protocol (MCP)?",
+          "What can MCP enable?",
+          "Why does MCP matter?",
+          "Broad ecosystem support",
+          "Start Building",
+          "Learn more",
+          "Community"
+        ],
+        "tags": [
+          "Article",
+          "TechArticle"
+        ],
+        "text": "Get startedMCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems. Using MCP, AI applications like Claude or ChatGPT can connect to data sources (e.g. local files, databases), tools (e.g. search engines, calculators) and workflows (e.g. specialized prompts)—enabling them to access key information and perform tasks. Think of MCP like a USB-C port for AI applications. Just as USB-C provides a standardized way to connect electronic devices, MCP provides a standardized way to connect AI applications to external systems. What can MCP enable?  Agents can access your Google Calendar and Notion, acting as a more personalized AI assistant. Claude Code can generate an entire web app using a Figma design. Enterprise chatbots can connect to multiple databases across an organization, empowering users to analyze data using chat. AI models can create 3D designs on Blender and print them out using a 3D printer.  Why does MCP matter? Depending on where you sit in the ecosystem, MCP can have a range of benefits. Developers: MCP reduces development time and complexity when building, or integrating with, an AI application or agent. AI applications or agents: MCP gives them access to an ecosystem of data sources, tools and apps, which enhances their capabilities and improves the end-user experience. End-users: MCP results in more capable AI applications or agents that can access user data and take actions on the user’s behalf when necessary.  Broad ecosystem support MCP is an open protocol supported across a wide range of clients and servers. AI assistants like Claude and ChatGPT, development tools like Visual Studio Code, Cursor, MCPJam, and many others all support MCP — making it easy to build once and integrate everywhere.Start Building Create MCP servers to expose your data and toolsDevelop applications that connect to MCP serversBuild interactive apps that run inside AI clients Learn more Learn the core concepts and architecture of MCPUnderstand the security considerations and best practices for MCP Community Learn how to get involved and contribute to MCPWas this page helpful?",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b56",
+      "bookmark": {
+        "id": "b56",
+        "parentId": "f23",
+        "title": "Mermaid | Diagramming and charting tool",
+        "url": "https://mermaid.js.org/",
+        "canonicalUrl": "https://mermaid.js.org/"
+      },
+      "expectedFolderId": "f23",
+      "expectedFolderPath": "书签栏 / 设计与图表 / 原型设计与白板",
+      "topCategory": "设计与图表",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2804,
+      "page": {
+        "title": "Mermaid | Diagramming and charting tool",
+        "url": "https://mermaid.js.org/",
+        "description": "Mermaid is a JavaScript diagramming and charting tool that renders Markdown-inspired text definitions into flowcharts, sequence diagrams, Gantt charts and more.",
+        "headings": [
+          "Meet The Team",
+          "Knut Sveidqvist",
+          "Sidharth Vinod",
+          "Ashish Jain",
+          "Alois Klink",
+          "Neil Cuzon",
+          "Tyler Liu",
+          "Per Brolin",
+          "Reda Al Sulais",
+          "Nikolay Rozhkov",
+          "Justin Greywolf",
+          "Steph Huynh"
+        ],
+        "text": "Meet The TeamKnut SveidqvistCreatorSidharth VinodDeveloperAshish JainDeveloperAlois KlinkDeveloperNeil CuzonDeveloperTyler LiuDeveloperPer BrolinDeveloperReda Al SulaisDeveloperNikolay RozhkovDeveloperJustin GreywolfDeveloperSteph HuynhDeveloperMatthieu MorelDeveloperMarc FaberDeveloperYash SinghDeveloperNacho OrlandoniDeveloperMindaugas LaganeckasDeveloperContributorsJoin the community and get involved!",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b1",
+      "bookmark": {
+        "id": "b1",
+        "parentId": "f3",
+        "title": "React",
+        "url": "https://react.dev/",
+        "canonicalUrl": "https://react.dev/"
+      },
+      "expectedFolderId": "f3",
+      "expectedFolderPath": "书签栏 / 工程开发 / 前端框架",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1988,
+      "page": {
+        "title": "React",
+        "url": "https://react.dev/",
+        "description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+        "headings": [
+          "React",
+          "Create user interfaces from components",
+          "Video.js",
+          "My video",
+          "Write components with code and markup",
+          "VideoList.js",
+          "3 Videos",
+          "First video",
+          "Second video",
+          "Third video",
+          "Add interactivity wherever you need it",
+          "SearchableVideoList.js"
+        ],
+        "text": "ReactThe library for web and native user interfacesCreate user interfaces from componentsReact lets you build user interfaces out of individual pieces called components. Create your own React components like Thumbnail, LikeButton, and Video. Then combine them into entire screens, pages, and apps.Video.jsfunction Video({ video }) { return ( <div> <Thumbnail video={video} /> <a href={video.url}> <h3>{video.title}</h3> <p>{video.description}</p> </a> <LikeButton video={video} /> </div> );}Whether you work on your own or with thousands of other developers, using React feels the same. It is designed to let you seamlessly combine components written by independent people, teams, and organizations.Write components with code and markupReact components are JavaScript functions. Want to show some content conditionally? Use an if statement. Displaying a list? Try array map(). Learning React is learning programming.VideoList.jsfunction VideoList({ videos, emptyHeading }) { const count = videos.length; let heading = emptyHeading; if (count > 0) { const noun = count > 1 ? 'Videos' : 'Video'; heading = count + ' ' + noun; } return ( <section> <h2>{heading}</h2> {videos.map(video => <Video key={video.id} video={video} /> )} </section> );}This markup syntax is called JSX. It is a JavaScript syntax extension popularized by React. Putting JSX markup close to related rendering logic makes React components easy to create, maintain, and delete.Add interactivity wherever you need itReact components receive data and return what should appear on the screen. You can pass them new data in response to an interaction, like when the user types into an input. React will then update the screen to match the new data.SearchableVideoList.jsimport { useState } from 'react';function SearchableVideoList({ videos }) { const [searchText, setSearchText] = useState(''); const foundVideos = filterVideos(videos, searchText); return ( <> <SearchInput value={searchText} onChange={newText => setSearchText(newText)} /> <VideoList videos={foundVideos} emptyHeading={`No matches for “${searchText}”`} /> </> );}You don’t have to build your whole page in React. Add React to your existing HTML page, and render interactive React components anywhere on it.Go full-stack with a frameworkReact is a library. It lets you put components together, but it doesn’t prescribe how to do routing and data fetching. To build an entire app with React, we recommend a full-stack React framework like Next.js or React Router.confs/[slug].jsimport { db } from './database.js';import { Suspense } from 'react';async function ConferencePage({ slug }) { const conf = await db.Confs.find({ slug }); return ( <ConferenceLayout conf={conf}> <Suspense fallback={<TalksLoading />}> <Talks confId={conf.id} /> </Suspense> </ConferenceLayout> );}async function Talks({ confId }) { const talks = await db.Talks.findAll({ confId }); const videos = talks.map(talk => talk.video); return <SearchableVideoList videos={videos} />;}React is also an architecture. Frameworks that implement it let you fetch data in asynchronous components that run on the server or even during the build. Read data from a file or a database, and pass it down to your interactive components.Use the best from every platformPeople love web and native apps for different reasons. React lets you build both web apps and native apps using the same skills. It leans upon each platform’s unique strengths to let your interfaces feel just right on every platform.With React, you can be a web and a native developer. Your team can ship to many platforms without sacrificing the user experience. Your organization can bridge the platform silos, and form teams that own entire features end-to-end.Upgrade when the future is readyReact approaches changes with care. Every React commit is tested on business-critical surfaces with over a billion users. Over 100,000 React components at Meta help validate every migration strategy.The React team is always researching how to improve React. Some research takes years to pay off. React has a high bar for taking a research idea into production. Only proven approaches become a part of React.Latest React NewsJoin a community of millionsYou’re not alone. Two million developers from all over the world visit the React docs every month. React is something that people and teams can agree on.This is why React is more than a library, an architecture, or even an ecosystem. React is a community. It’s a place where you can ask for help, find opportunities, and meet new friends. You will meet both developers and designers, beginners and experts, researchers and artists, teachers and students. Our backgrounds may be very different, but React lets us all create user interfaces together.Welcome to the React communityGet Started",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b46",
+      "bookmark": {
+        "id": "b46",
+        "parentId": "f19",
+        "title": "Kubernetes",
+        "url": "https://kubernetes.io/",
+        "canonicalUrl": "https://kubernetes.io/"
+      },
+      "expectedFolderId": "f19",
+      "expectedFolderPath": "书签栏 / 云原生与运维 / 容器与编排",
+      "topCategory": "云原生与运维",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 3017,
+      "page": {
+        "title": "Kubernetes",
+        "url": "https://kubernetes.io/",
+        "description": "Kubernetes, also known as K8s, is an open source system for automating deployment, scaling, and management of containerized applications.\nIt groups containers that make up an application into logical units for easy management and discovery. Kubernetes builds upon 15 years of experience of running production workloads at Google, combined with best-of-breed ideas and practices from the community.\nPlanet scaleDesigned on the same principles that allow Google to run billions of containers a week, Kubernetes can",
+        "headings": [
+          "The Absolute Beginner's Guide To Cloud Native",
+          "Attend upcoming KubeCon + CloudNativeCon events",
+          "Kubernetes Features",
+          "Automated rollouts and rollbacks",
+          "Service discovery and load balancing",
+          "Storage orchestration",
+          "Secret and configuration management",
+          "Automatic bin packing",
+          "Batch execution",
+          "Self-healing",
+          "Horizontal scaling",
+          "Vertical scaling"
+        ],
+        "text": "Kubernetes, also known as K8s, is an open source system for automating deployment, scaling, and management of containerized applications.It groups containers that make up an application into logical units for easy management and discovery. Kubernetes builds upon 15 years of experience of running production workloads at Google, combined with best-of-breed ideas and practices from the community.Planet scaleDesigned on the same principles that allow Google to run billions of containers a week, Kubernetes can scale without increasing your operations team.Never outgrowWhether testing locally or running a global enterprise, Kubernetes flexibility grows with you to deliver your applications consistently and easily no matter how complex your need is.Run K8s anywhereKubernetes is open source giving you the freedom to take advantage of on-premises, hybrid, or public cloud infrastructure, letting you effortlessly move workloads to where it matters to you.To download Kubernetes, visit the download section.Kubernetes FeaturesAutomated rollouts and rollbacksKubernetes progressively rolls out changes to your application or its configuration, while monitoring application health to ensure it doesn't kill all your instances at the same time. If something goes wrong, Kubernetes will rollback the change for you. Take advantage of a growing ecosystem of deployment solutions.Service discovery and load balancingNo need to modify your application to use an unfamiliar service discovery mechanism. Kubernetes gives Pods their own IP addresses and a single DNS name for a set of Pods, and can load-balance across them.Storage orchestrationAutomatically mount the storage system of your choice, whether from local storage, a public cloud provider, or a network storage system such as iSCSI or NFS.Secret and configuration managementDeploy and update Secrets and application configuration without rebuilding your image and without exposing Secrets in your stack configuration.Automatic bin packingAutomatically places containers based on their resource requirements and other constraints, while not sacrificing availability. Mix critical and best-effort workloads in order to drive up utilization and save even more resources.Batch executionIn addition to services, Kubernetes can manage your batch and CI workloads, replacing containers that fail, if desired.Self-healingKubernetes restarts containers that crash, replaces entire Pods where needed, reattaches storage in response to wider failures, and can integrate with node autoscalers to self-heal even at the node level.Horizontal scalingScale your application up and down with a simple command, with a UI, or automatically based on CPU usage.Vertical scalingAutomatically adjust resource requests and limits based on actual usage patterns.We are a CNCF graduated project",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b36",
+      "bookmark": {
+        "id": "b36",
+        "parentId": "f13",
+        "title": "Chroma - the AI-native open-source embedding database",
+        "url": "https://www.trychroma.com/",
+        "canonicalUrl": "https://www.trychroma.com/"
+      },
+      "expectedFolderId": "f13",
+      "expectedFolderPath": "书签栏 / 数据与存储 / 向量数据库",
+      "topCategory": "数据与存储",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2323,
+      "page": {
+        "title": "Chroma - open-source search infrastructure for AI",
+        "url": "https://www.trychroma.com/",
+        "description": "Open-source search infrastructure for AI",
+        "headings": [
+          "Open-source search infrastructure for AI",
+          "Fast, serverless, and scalable infrastructure supporting vector, full-text, regex, and metadata search. Built on object storage and trusted by millions of devel",
+          "Hidden",
+          "Product",
+          "Follow",
+          "Company",
+          "Legal"
+        ],
+        "text": "Fast, serverless, and scalable infrastructure supporting vector, full-text, regex, and metadata search. Built on object storage and trusted by millions of developers. Open-source Apache 2.0.15M+ monthly downloadsApache 2.0  27k Github starsLow latency searchFast queries over billions of multi-tenant indexes.No engineering opsScales with your data and traffic. SOC 2 Type II.Features◇Sparse vector searchLexical search (BM25, SPLADE)◆Vector searchSemantic similarity search●Full-text searchTrigram and regex search◐Metadata searchFiltering and faceted search◊ForkingDataset versioning, A/B testing, and roll-outs▣CLICommand-line tools for developmentPerformanceFast search over billions of multi-tenant indexesChroma's indexes are built and optimized for object-storage offering unparalleled cost and performance. State-of-the-art vector, full-text, and regex search.LatencyQuery Latency@384 dim at 100k vectorsWarmColdp5020ms650msp9027ms1.2sp9957ms1.5sContact us to run a POC for your specific workload. Dedicated clusters can be scaled to your specific requirements.Technical specsWrite throughput (per collection)30 MB/s (2000+ QPS)Concurrent reads (per collection)10 (200+ QPS)Collections per database1MRecords per collection5MRecall90-100%Zero-ops infraUnlike legacy search systems, Chroma is a database you'll want to be on-call for.✓Auto-scales with usage✓No manual tuning✓Serverless pricingChroma takes full advantage of object storage with automatic query-aware data tiering and caching.✓Vectors are large: 1GB text → 15GB of vectors✓Memory is expensive: $5/GB/mo✓Object storage is not: $0.02/GB/moEnterpriseChroma brings the security, compliance, education and operational model enterprises need with our Apache 2.0 architecture.Multi-cloud/multi-region replication and point-in-time-recovery ensure a resilient and scalable search system with the same 0-ops story as Cloud.Contact usHidden[▶] Videos[●] Open source communityOpen-source databases give your team the control and flexibility to build exactly what you need. No licensing limits, no vendor lock-in, just reliable performance backed by a large community.Github →Chroma has over 26k GitHub stars and is used in over 90k other open-source codebases on GitHub. It is downloaded over 11M times a month.Discord →Join the Discord to see what people are building!Run Chroma OSS →Run Chroma on your own infrastructure with our open-source deployment guides.[◆] SupportOpen-source →Join our 10K person strong Discord community to get fast and expert help from the open-source community.All plans →Helpful support direct from engineers on the Chroma teamPro plan →Direct Slack communication for fast support and help designing and iterating your search system.[▲] ResearchOur research spans both basic and applied research for search, retrieval, agents, and context engineering.[■] UpdatesChroma's project is rapidly improving. Here are the latest updates.We’re looking for curious people who are dedicated to becoming world-class at their craft to join our team.Get startedGet up and running in 30 seconds or less with $5 in free credits.Quick Startpip install chromadbnpm install chromadb",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b54",
+      "bookmark": {
+        "id": "b54",
+        "parentId": "f21",
+        "title": "Terraform by HashiCorp",
+        "url": "https://www.terraform.io/",
+        "canonicalUrl": "https://www.terraform.io/"
+      },
+      "expectedFolderId": "f21",
+      "expectedFolderPath": "书签栏 / 云原生与运维 / 基础设施与代理网关",
+      "topCategory": "云原生与运维",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 3669,
+      "page": {
+        "title": "Terraform | HashiCorp Developer",
+        "url": "https://www.terraform.io/",
+        "description": "Explore Terraform product documentation, tutorials, and examples.",
+        "headings": [
+          "Automate Infrastructure on Any Cloud",
+          "What is Terraform?",
+          "Get Started",
+          "Sandbox",
+          "Best Practices",
+          "Featured Documentation",
+          "Popular Use Cases",
+          "Get Certified"
+        ],
+        "text": "Terraform is an infrastructure as code tool that lets you build, change, and version infrastructure safely and efficiently. This includes low-level components like compute instances, storage, and networking; and high-level components like DNS entries and SaaS features.Learn more",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b17",
+      "bookmark": {
+        "id": "b17",
+        "parentId": "f7",
+        "title": "Rust Programming Language",
+        "url": "https://www.rust-lang.org/",
+        "canonicalUrl": "https://www.rust-lang.org/"
+      },
+      "expectedFolderId": "f7",
+      "expectedFolderPath": "书签栏 / 工程开发 / 编程语言与运行时",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2900,
+      "page": {
+        "title": "Rust Programming Language",
+        "url": "https://www.rust-lang.org/",
+        "description": "A language empowering everyone to build reliable and efficient software.",
+        "headings": [
+          "Rust",
+          "A language empowering everyone  to build reliable and efficient software.",
+          "Why Rust?",
+          "Performance",
+          "Reliability",
+          "Productivity",
+          "Build it in Rust",
+          "Command Line",
+          "WebAssembly",
+          "Networking",
+          "Embedded",
+          "Rust in production"
+        ],
+        "text": "Performance  Rust is blazingly fast and memory-efficient: with no runtime or garbage collector, it can power performance-critical services, run on embedded devices, and easily integrate with other languages.    Reliability  Rust’s rich type system and ownership model guarantee memory-safety and thread-safety — enabling you to eliminate many classes of bugs at compile-time.    Productivity  Rust has great documentation, a friendly compiler with useful error messages, and top-notch tooling — an integrated package manager and build tool, smart multi-editor support with auto-completion and type inspections, an auto-formatter, and more.       In 2018, the Rust community decided to improve the programming experience for a few distinct domains (see the 2018 roadmap). For these, you can find many high-quality crates and some awesome guides on how to get started.     Command Line   Whip up a CLI tool quickly with Rust’s robust ecosystem. Rust helps you maintain your app with confidence and distribute it with ease.  Building Tools    WebAssembly   Use Rust to supercharge your JavaScript, one module at a time. Publish to npm, bundle with webpack, and you’re off to the races.  Writing Web Apps    Networking   Predictable performance. Tiny resource footprint. Rock-solid reliability. Rust is great for network services.  Working On Servers    Embedded   Targeting low-resource devices? Need low-level control without giving up high-level conveniences? Rust has you covered.  Starting With Embedded       Hundreds of companies around the world are using Rust in production today for fast, low-resource, cross-platform solutions. From startups to large corporations, from embedded devices to scalable web services, Rust is a great fit.       Read Rust We love documentation! Take a look at the books available online, as well as key blog posts and user guides. Read the book   Watch Rust The Rust community has a dedicated YouTube channel collecting a huge range of presentations and tutorials. Watch the Videos    Contribute code  Rust is truly a community effort, and we welcome contribution from hobbyists and production users, from newcomers and seasoned professionals. Come help us make the Rust experience even better!   Read Contribution Guide       Rust would not exist without the generous contributions of time, work, and resources from individuals and companies. We are very grateful for the support!   Individuals Rust is a community project and is very thankful for the many community contributions it receives. See individual contributors",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b61",
+      "bookmark": {
+        "id": "b61",
+        "parentId": "f26",
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/en-US/",
+        "canonicalUrl": "https://developer.mozilla.org/en-US"
+      },
+      "expectedFolderId": "f26",
+      "expectedFolderPath": "书签栏 / 文档与知识工具 / 开发文档与参考",
+      "topCategory": "文档与知识工具",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1454,
+      "page": {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/en-US/",
+        "description": "The MDN Web Docs site provides information about Open Web technologies including HTML, CSS, and APIs for both Web sites and progressive web apps.",
+        "headings": [
+          "Using CSS anchor positioning"
+        ],
+        "text": "CSS  Using CSS anchor positioning  The CSS anchor positioning module defines features that allow you to tether elements together. Elements can be defined as anchor elements and anchor-positioned elements. Anchor-positioned elements can be bound to anchor elements. The anchor-positioned elements can then have their size and position set relative to the size and location of the anchor elements to which they are bound.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b22",
+      "bookmark": {
+        "id": "b22",
+        "parentId": "f8",
+        "title": "Express - Node.js web application framework",
+        "url": "https://expressjs.com/",
+        "canonicalUrl": "https://expressjs.com/"
+      },
+      "expectedFolderId": "f8",
+      "expectedFolderPath": "书签栏 / 工程开发 / 后端 Web 框架",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2330,
+      "page": {
+        "title": "Express.js · Node.js web application framework",
+        "url": "https://expressjs.com/",
+        "description": "Fast, unopinionated, minimalist web framework for Node.js",
+        "headings": [
+          "Contributing to Express in 2026 and beyond: where to start",
+          "Fast, unopinionated, minimalist web framework for Node.js",
+          "Clarity over complexity. For every developer.",
+          "Web Applications",
+          "APIs",
+          "Performance",
+          "Middleware"
+        ],
+        "text": "5.3.0const express = require('express');const app = express()const port = 3000app.get('/', (req, res) => { res.send('Hello World!')})app.listen(port, () => { console.log(`Example app listening on port ${port}`)})Web ApplicationsExpress is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.APIsWith a myriad of HTTP utility methods and middleware at your disposal, creating a robust API is quick and easy.PerformanceExpress provides a thin layer of fundamental web application features, without obscuring Node.js features that you know and love.MiddlewareExpress is a lightweight and flexible routing framework with minimal core features meant to be augmented through the use of Express middleware modules.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b13",
+      "bookmark": {
+        "id": "b13",
+        "parentId": "f6",
+        "title": "Vitest | Next Generation Testing Framework",
+        "url": "https://vitest.dev/",
+        "canonicalUrl": "https://vitest.dev/"
+      },
+      "expectedFolderId": "f6",
+      "expectedFolderPath": "书签栏 / 工程开发 / 测试与浏览器自动化",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1826,
+      "page": {
+        "title": "Vitest | Next Generation testing framework",
+        "url": "https://vitest.dev/",
+        "description": "Next generation testing framework powered by Vite",
+        "headings": [
+          "Next Generation Testing Framework",
+          "The Vite Native Test Runner",
+          "Fast. Lightweight. Integrated.",
+          "Free & open source"
+        ],
+        "tags": [
+          "vitest",
+          "vite",
+          "test",
+          "coverage",
+          "snapshot",
+          "react",
+          "vue",
+          "preact"
+        ],
+        "text": "ByNext Generation Testing Framework A Vite-native testing framework. It's fast!  Vitest was created to make testing just work for Vite apps. By building on top of Vite, Vitest natively understands your Vite config and is able to reuse the same resolve and transform pipelines.  You can also use Vitest even if you are not using Vite. It is Jest-compatible and works for backend code too. Learn moreFast. Lightweight. Integrated.Vite Powered Reuse Vite's config and plugins - consistent across your app and tests. But it's not required to use Vitest! Jest Compatible Expect, snapshot, coverage, and more - migrating from Jest is straightforward. Smart & instant watch mode Only rerun the related changes, just like HMR for tests! ESM, TypeScript, JSX Out-of-box ESM, TypeScript and JSX support powered by Oxc. See full features listFree & open sourceVitest is free and open source, made possible by wonderful sponsors.Become a SponsorSpecialPlatinum SponsorsGold",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b32",
+      "bookmark": {
+        "id": "b32",
+        "parentId": "f12",
+        "title": "RabbitMQ: One broker to queue them all",
+        "url": "https://www.rabbitmq.com/",
+        "canonicalUrl": "https://www.rabbitmq.com/"
+      },
+      "expectedFolderId": "f12",
+      "expectedFolderPath": "书签栏 / 数据与存储 / 缓存与消息队列",
+      "topCategory": "数据与存储",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1726,
+      "page": {
+        "title": "RabbitMQ: One broker to queue them all | RabbitMQ",
+        "url": "https://www.rabbitmq.com/",
+        "description": "",
+        "headings": [
+          "RabbitMQ",
+          "Free and Open Source",
+          "Commercial offering",
+          "Why RabbitMQ?",
+          "Interoperable",
+          "Flexible",
+          "Reliable",
+          "Examples of common use cases",
+          "Decoupling interconnected services",
+          "What are users saying?"
+        ],
+        "text": "RabbitMQ is Free and Open Source Software. In addition, Broadcom offers an enterprise grade commercial offering with 24/7 expert support.Free and Open SourceRabbitMQ is a powerful, enterprise grade open source messaging and streaming broker that enables efficient, reliable and versatile communication for applications — perfect for distributed microservices, real-time data, and IoT.Free under the Mozilla Public License 2.0, it has a vibrant global community. Dive in with our easy-to-use docs or contribute to shape its future!Commercial offeringIf you’re running mission-critical apps, Tanzu RabbitMQ’s enterprise-grade version is essential. It ensures your apps stay reliable and secure with 24/7 expert support from the engineers who make the product, longer lifecycle, disaster recovery, cloud cost savings, and industry compliance.See our commercial features and support timelines.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b8",
+      "bookmark": {
+        "id": "b8",
+        "parentId": "f4",
+        "title": "webpack",
+        "url": "https://webpack.js.org/",
+        "canonicalUrl": "https://webpack.js.org/"
+      },
+      "expectedFolderId": "f4",
+      "expectedFolderPath": "书签栏 / 工程开发 / 前端构建工具",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1512,
+      "page": {
+        "title": "webpack",
+        "url": "https://webpack.js.org/",
+        "description": "webpack bundles JavaScript, CSS, HTML, WebAssembly and assets into optimized output for browsers, Node.js, Deno, Bun and other environments.",
+        "headings": [
+          "bundle your assets  scripts",
+          "Install Webpack",
+          "Write Your Code",
+          "Bundle It",
+          "Awesome, isn't it? Let's dive in!",
+          "Support the Team",
+          "Latest Sponsors",
+          "Platinum Sponsors",
+          "Gold Sponsors",
+          "Silver Sponsors",
+          "Bronze Sponsors",
+          "Backers"
+        ],
+        "text": "Install Webpack npm install --save-dev webpack webpack-cli Write Your Code src/index.html <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <title>My App</title> <link rel=\"stylesheet\" href=\"./styles.css\" /> </head> <body> <script type=\"module\" src=\"./index.js\"></script> </body> </html>src/index.js import bar from \"./bar.js\"; bar(); src/styles.css body { font-family: system-ui; } Bundle It Point webpack at the page in webpack.config.js: export default { entry: \"./src/index.html\", output: { // the page loads a `<script type=\"module\">`, so emit ES modules to match module: true, }, }; Webpack parses the page, bundles everything it references, and rewrites the URLs. No loader, no plugin. Prefer a video walkthrough? dist/index.html <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <title>My App</title> <link rel=\"stylesheet\" href=\"styles.css\" /> </head> <body> <script type=\"module\" src=\"index.mjs\"></script> </body> </html> Then run webpack on the command-line. HTML, CSS and JavaScript are all handled by webpack itself, so dist/ ends up with the page and the assets it points at. npx webpack --mode development --mode development leaves the page and the stylesheet unminified and maps the bundle back to your own files in browser devtools, so what you debug looks like what you wrote. npx webpack --mode production --mode production minifies the page, the stylesheet and the script, and drops the code nothing uses. That is the build you deploy. Awesome, isn't it? Let's dive in!  quickly in our Guides section, or dig into the  section for more high-level information on the core notions behind webpack. The Native HTML and Native CSS guides cover what the built-in support does, and how to migrate an existing setup onto it.",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b2",
+      "bookmark": {
+        "id": "b2",
+        "parentId": "f3",
+        "title": "Vue.js - The Progressive JavaScript Framework",
+        "url": "https://vuejs.org/",
+        "canonicalUrl": "https://vuejs.org/"
+      },
+      "expectedFolderId": "f3",
+      "expectedFolderPath": "书签栏 / 工程开发 / 前端框架",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 2011,
+      "page": {
+        "title": "Vue.js - The Progressive JavaScript Framework | Vue.js",
+        "url": "https://vuejs.org/",
+        "description": "Vue.js - The Progressive JavaScript Framework",
+        "headings": [
+          "The ProgressiveJavaScript Framework",
+          "Versatile",
+          "User-friendly",
+          "Efficient",
+          "Platinum Sponsors",
+          "Gold Sponsors"
+        ],
+        "text": "The ProgressiveJavaScript Framework  An approachable, performant and versatile framework for building web user interfaces. Play icon Why Vue  Get Started Install Get Security Updates for Vue 2  Special Sponsor slot is now vacant - Inquire now Versatile A rich, incrementally adoptable ecosystem that scales between a library and a full-featured framework. User-friendly Builds on top of standard HTML, CSS and JavaScript with intuitive API and world-class documentation. Efficient Truly reactive, compiler-optimized rendering system that rarely requires manual optimization. Platinum SponsorsBecome a SponsorGold SponsorsBecome a SponsorDocsQuick StartGuideTutorialExamplesAPIGlossaryError ReferenceVue 2 DocsMigration from Vue 2AboutFAQTeamReleasesCommunity GuideCode of ConductPrivacy PolicyThe DocumentarySupportSponsorPartnersResourcesThemesUI ComponentsPlugins CollectionCertificationJobsT-Shirt ShopOfficial LibrariesVue RouterPiniaTooling GuideVideo CoursesVue MasteryVue SchoolHelpDiscord ChatGitHub DiscussionsDEV CommunityNewsBlogTwitterEventsNewsletters",
+        "truncated": false,
+        "mode": "body"
+      }
+    },
+    {
+      "id": "real-b19",
+      "bookmark": {
+        "id": "b19",
+        "parentId": "f7",
+        "title": "Node.js — Run JavaScript Everywhere",
+        "url": "https://nodejs.org/en",
+        "canonicalUrl": "https://nodejs.org/en"
+      },
+      "expectedFolderId": "f7",
+      "expectedFolderPath": "书签栏 / 工程开发 / 编程语言与运行时",
+      "topCategory": "工程开发",
+      "holdoutBucket": "multi",
+      "fetchStatus": "http-200",
+      "extractQuality": "rich",
+      "fetchLatencyMs": 1824,
+      "page": {
+        "title": "Node.js — Run JavaScript Everywhere",
+        "url": "https://nodejs.org/en",
+        "description": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+        "headings": [
+          "Run JavaScript Everywhere"
+        ],
+        "text": "// server.mjs import {  } from 'node:http';  const  = ((, ) => {  .(200, { 'Content-Type': 'text/plain' });  .('Hello World!\\n'); });  // starts a simple http server locally on port 3000 .(3000, '127.0.0.1', () => {  .('Listening on 127.0.0.1:3000'); });  // run with `node server.mjs`// tests.mjs import  from 'node:assert'; import  from 'node:test';  ('that 1 is equal 1', () => {  .(1, 1); });  ('that throws as 1 is not equal 2', () => {  // throws an exception because 1 != 2  .(1, 2); });  // run with `node tests.mjs`// crypto.mjs import {  } from 'node:crypto'; import {  } from 'node:fs/promises';  const  = ('sha1');  .('hex'); // ensure you have a `package.json` file for this test! .(await ('package.json')); .();  const  = .();  // run with `node crypto.mjs`// streams.mjs import { ,  } from 'node:fs'; import {  } from 'node:stream/promises'; import {  } from 'node:zlib';  // ensure you have a `package.json` file for this test! await (  ('package.json'),  (),  ('package.json.gz') );   // run with `node streams.mjs`// threads.mjs import { , ,  ,  } from 'node:worker_threads';  if () {  const  = 'some data';  const  = new (import.meta., { :  });  .('message',  => .('Reply from Thread:', )); } else {  const  = ;  .((.toUpperCase())); }  // run with `node threads.mjs`",
+        "truncated": false,
+        "mode": "body"
+      }
+    }
+  ],
+  "skippedDead": []
+}

@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in MarkPerch
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug! **Never paste real API keys, auth headers, or private bookmark exports.** Use redacted or synthetic examples.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear, concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: MarkPerch version, Chrome version, OS, and provider type (e.g. OpenAI / DeepSeek / Ollama / TypeSafe Jev / manual-only).
+      placeholder: "MarkPerch 0.1.0, Chrome 134, macOS, DeepSeek"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted screenshots or console errors (optional)
+      description: Ensure no personal URLs or API keys appear in screenshots or logs.

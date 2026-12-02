@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title data-i18n="MarkPerch · 归签设置">MarkPerch · 归签设置</title>
+  </head>
+  <body>
+    <main class="options">
+      <header class="settings-header">
+        <div class="settings-header-title">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"
+              ><svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15.5L12 16l-6.5 4.5V5A1.5 1.5 0 0 1 7 3.5Z"
+                /></svg></span
+            >MarkPerch <small><span data-i18n="归签">归签</span></small>
+          </div>
+          <h1><span data-i18n="归签设置">归签设置</span></h1>
+          <p class="muted">
+            <span data-i18n="手动收藏免费，AI 推荐按需开启。"
+              >手动收藏免费，AI 推荐按需开启。</span
+            >
+          </p>
+        </div>
+        <div class="header-controls">
+          <div
+            id="theme-settings"
+            class="theme-control"
+            role="group"
+            aria-label="外观主题"
+            data-i18n-aria-label="外观主题"
+          ></div>
+          <section
+            id="language-settings"
+            class="language-card"
+            aria-label="界面语言"
+            data-i18n-aria-label="界面语言"
+          ></section>
+        </div>
+      </header>
+      <div class="options-workbench" id="options-workbench">
+        <nav
+          class="options-nav"
+          aria-label="设置分组"
+          data-i18n-aria-label="设置分组"
+        >
+          <button
+            type="button"
+            class="options-nav-btn"
+            data-nav-tab="ai"
+            aria-current="page"
+          >
+            <span data-i18n="AI 模型与服务">AI 模型与服务</span>
+          </button>
+          <button type="button" class="options-nav-btn" data-nav-tab="entry">
+            <span data-i18n="常规与入口">常规与入口</span>
+          </button>
+          <button type="button" class="options-nav-btn" data-nav-tab="privacy">
+            <span data-i18n="隐私与排除范围">隐私与排除范围</span>
+          </button>
+          <button type="button" class="options-nav-btn" data-nav-tab="data">
+            <span data-i18n="索引、用量与备份">索引、用量与备份</span>
+          </button>
+        </nav>
+        <div class="options-main">
+          <div class="options-section is-tab-active" data-section-tabs="ai">
+            <section id="ai-settings"></section>
+            <section id="recommendation-settings"></section>
+            <div id="ai-extra-settings" hidden>
+              <section
+                id="advanced-ai-settings"
+                aria-label="可选 AI 服务"
+                data-i18n-aria-label="可选 AI 服务"
+              ></section>
+            </div>
+            <section id="provider-profiles-settings"></section>
+          </div>
+          <div class="options-section" data-section-tabs="entry">
+            <section class="option-card">
+              <h2><span data-i18n="收藏入口">收藏入口</span></h2>
+              <p>
+                <span data-i18n="点击工具栏的归签图标，或按">
+                  点击工具栏的归签图标，或按 </span
+                ><strong>Alt + Shift + M</strong
+                ><span data-i18n="打开收藏面板。"> 打开收藏面板。 </span>
+              </p>
+              <label class="check-row"
+                ><input id="enabled" type="checkbox" disabled /><span
+                  class="check-label"
+                  data-i18n="在网页上显示悬浮按钮"
+                >
+                  在网页上显示悬浮按钮 </span
+                ><span id="floating-status"></span
+              ></label>
+              <p id="permission" class="muted"></p>
+              <div class="actions">
+                <button id="shortcuts" type="button">
+                  <span data-i18n="修改快捷键">修改快捷键</span>
+                </button>
+              </div>
+              <details
+                id="floating-sites"
+                class="settings-details compact"
+                hidden
+              >
+                <summary>
+                  <span data-i18n="在部分网站隐藏悬浮按钮"
+                    >在部分网站隐藏悬浮按钮</span
+                  >
+                </summary>
+                <label for="hidden"
+                  ><span data-i18n="每行填写一个网站地址"
+                    >每行填写一个网站地址</span
+                  ></label
+                >
+                <textarea
+                  id="hidden"
+                  rows="3"
+                  placeholder="https://example.com"
+                ></textarea>
+                <p class="muted">
+                  <span data-i18n="只隐藏网页按钮，不影响工具栏收藏和 AI 推荐。"
+                    >只隐藏网页按钮，不影响工具栏收藏和 AI 推荐。</span
+                  >
+                </p>
+                <div class="actions">
+                  <button id="save" type="button" class="primary" disabled>
+                    <span data-i18n="保存隐藏网站">保存隐藏网站</span>
+                  </button>
+                </div>
+              </details>
+              <p class="muted">
+                <span data-i18n="开关自动保存，无需再点保存。"
+                  >开关自动保存，无需再点保存。</span
+                >
+              </p>
+              <p id="status" role="status"></p>
+            </section>
+            <section class="option-card">
+              <h2>
+                <span data-i18n="保存后行为">保存后行为</span>
+                <span id="auto-close-status"></span>
+              </h2>
+              <label class="check-row"
+                ><input
+                  id="auto-close-after-save"
+                  type="checkbox"
+                  disabled
+                /><span
+                  class="check-label"
+                  data-i18n="收藏后自动关闭弹窗（2.5 秒内可撤销）"
+                  >收藏后自动关闭弹窗（2.5 秒内可撤销）</span
+                ></label
+              >
+              <p class="muted">
+                <span
+                  data-i18n="开启后，保存书签时显示 2.5 秒倒计时，期间可点“撤销”或“保持打开”；关闭后将留在面板继续编辑。"
+                  >开启后，保存书签时显示 2.5
+                  秒倒计时，期间可点“撤销”或“保持打开”；关闭后将留在面板继续编辑。</span
+                >
+              </p>
+              <p id="auto-close-feedback" role="status"></p>
+            </section>
+          </div>
+          <div class="options-section" data-section-tabs="privacy">
+            <details
+              id="advanced-settings"
+              class="option-card settings-details advanced-settings"
+            >
+              <summary>
+                <span data-i18n="更多设置">更多设置</span>
+              </summary>
+              <p id="privacy-off-hint" class="muted" hidden>
+                <span
+                  data-i18n="开启“AI 推荐”后，可在此配置不使用 AI 的网站和排除目录。"
+                  >开启“AI 推荐”后，可在此配置不使用 AI 的网站和排除目录。</span
+                >
+              </p>
+              <div id="ai-scope-settings" hidden>
+                <section id="ai-site-settings"></section>
+                <section id="learning-scope-settings"></section>
+              </div>
+            </details>
+          </div>
+          <div class="options-section" data-section-tabs="data">
+            <details
+              id="maintenance-settings"
+              class="settings-details settings-group"
+            >
+              <summary><span data-i18n="搜索维护">搜索维护</span></summary>
+              <section id="search-maintenance"></section>
+              <section id="learning-settings"></section>
+              <section class="maintenance-tool">
+                <h3><span data-i18n="受限页面权限">受限页面权限</span></h3>
+                <p>
+                  <span
+                    data-i18n="收藏 Chrome 内部页面时按需申请。此权限允许读取所有标签页的标题和网址，不读取正文。"
+                  >
+                    收藏 Chrome
+                    内部页面时按需申请。此权限允许读取所有标签页的标题和网址，不读取正文。
+                  </span>
+                </p>
+                <p id="tabs-permission" class="muted"></p>
+                <div class="actions">
+                  <button
+                    id="revoke-tabs"
+                    type="button"
+                    class="danger-btn"
+                    hidden
+                  >
+                    <span data-i18n="撤回标签页权限">撤回标签页权限</span>
+                  </button>
+                </div>
+              </section>
+            </details>
+            <div id="usage-backup-section">
+              <section id="usage-settings"></section>
+              <section id="backup-settings"></section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "@mozilla/readability",
+    "version": "0.6.0",
+    "license": "Apache-2.0",
+    "files": [
+      "Apache-2.0.txt",
+      "readability-NOTICE.txt"
+    ],
+    "source": "https://github.com/mozilla/readability"
+  },
+  {
+    "name": "@wxt-dev/browser",
+    "version": "0.3.0",
+    "license": "MIT",
+    "files": [
+      "wxt-MIT.txt"
+    ],
+    "source": "https://github.com/wxt-dev/wxt/tree/main/packages/browser"
+  },
+  {
+    "name": "dexie",
+    "version": "4.4.6",
+    "license": "Apache-2.0",
+    "files": [
+      "Apache-2.0.txt",
+      "dexie-NOTICE.txt"
+    ],
+    "source": "https://github.com/dexie/Dexie.js"
+  },
+  {
+    "name": "flexsearch",
+    "version": "0.8.212",
+    "license": "Apache-2.0",
+    "files": [
+      "Apache-2.0.txt",
+      "flexsearch-NOTICE.txt"
+    ],
+    "source": "https://github.com/nextapps-de/flexsearch"
+  },
+  {
+    "name": "fuzzysort",
+    "version": "4.0.2",
+    "license": "MIT",
+    "files": [
+      "fuzzysort-MIT.txt"
+    ],
+    "source": "https://github.com/farzher/fuzzysort"
+  },
+  {
+    "name": "pinyin-pro",
+    "version": "3.29.4",
+    "license": "MIT",
+    "files": [
+      "pinyin-pro-MIT.txt"
+    ],
+    "source": "https://github.com/zh-lx/pinyin-pro"
+  },
+  {
+    "name": "valibot",
+    "version": "1.5.0",
+    "license": "MIT",
+    "files": [
+      "valibot-MIT.txt"
+    ],
+    "source": "https://github.com/open-circle/valibot"
+  },
+  {
+    "name": "wxt",
+    "version": "0.21.4",
+    "license": "MIT",
+    "files": [
+      "wxt-MIT.txt"
+    ],
+    "source": "https://github.com/wxt-dev/wxt"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "MarkPerch · Bookmarks"
+  },
+  "extensionDescription": {
+    "message": "Find the right folder for your Chrome bookmarks."
+  },
+  "actionTitle": {
+    "message": "MarkPerch · Bookmark this page"
+  },
+  "openPanel": {
+    "message": "Open the MarkPerch bookmark panel"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "markperch-chrome-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt -b chrome",
+    "build": "wxt build -b chrome",
+    "postinstall": "wxt prepare",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:artifact": "node scripts/check-artifact.mjs",
+    "eval:accuracy": "node scripts/eval-accuracy.mjs",
+    "format:check": "prettier --check \"src/**/*.{ts,css}\" \"entrypoints/**/*.{ts,html}\" \"tests/**/*.ts\" \"scripts/**/*.mjs\" wxt.config.ts vitest.config.ts tsconfig.json package.json",
+    "package:zip": "npm run build && python3 scripts/package-release.py",
+    "test:package": "python3 tests/package_release_test.py",
+    "check:licenses": "node scripts/check-licenses.mjs"
+  },
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "dexie": "4.4.6",
+    "flexsearch": "0.8.212",
+    "fuzzysort": "4.0.2",
+    "pinyin-pro": "3.29.4",
+    "valibot": "1.5.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.3.0",
+    "@types/node": "26.6.2",
+    "fake-indexeddb": "6.2.5",
+    "jsdom": "30.1.1",
+    "prettier": "3.9.9",
+    "typescript": "7.0.2",
+    "undici": "8.12.2",
+    "vite": "8.3.3",
+    "vitest": "5.0.3",
+    "wxt": "0.21.4"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "source-map-js": "1.2.2"
+  }
+}
