@@ -310,7 +310,11 @@ export function mountRecommendations(
     const first = rendered[0];
     if (first && !busy) select(first, true);
   }
-  function render(result: RecommendationResult) {
+  function render(
+    result: RecommendationResult,
+    waitStartedAt: number,
+    requestedAt: number,
+  ) {
     previewSource = null;
     hasAttempted = true;
     snapshot =
@@ -355,6 +359,7 @@ export function mountRecommendations(
       state.textContent += t(" · 已参考多次收藏确认调整首选（本地）");
     else if (result.preference?.matchedExamples)
       state.textContent += t(" · 匹配到历史确认样例，保持原推荐顺序");
+    renderRows(result);
     const details: string[] = [];
     if (result.evidence?.truncated) details.push(t("本次只读取了部分正文。"));
     if (result.status === "basic")
@@ -376,6 +381,17 @@ export function mountRecommendations(
       );
     if (result.timings.total) {
       const fmtSec = (ms: number) => (ms / 1000).toFixed(2);
+      const wait = fmtSec(performance.now() - waitStartedAt);
+      const preparation = requestedAt - waitStartedAt;
+      details.push(
+        preparation >= 10
+          ? t(
+              "面板等待 {0} 秒（含请求前准备 {1} 秒）。",
+              wait,
+              fmtSec(preparation),
+            )
+          : t("面板等待 {0} 秒。", wait),
+      );
       const phases: string[] = [];
       const addPhase = (ms: number | undefined, label: string) => {
         if (typeof ms === "number" && Number.isFinite(ms) && ms >= 10)
@@ -391,12 +407,12 @@ export function mountRecommendations(
       details.push(
         phases.length
           ? t(
-              "本次推荐耗时 {0} 秒（{1}）。",
+              "生成该结果耗时 {0} 秒（{1}）。",
               fmtSec(result.timings.total),
               phases.join(" · "),
             )
           : t(
-              "本次推荐耗时 {0} 秒。",
+              "生成该结果耗时 {0} 秒。",
               (result.timings.total / 1000).toFixed(1),
             ),
       );
@@ -405,6 +421,8 @@ export function mountRecommendations(
     hasDetails = details.length > 0;
     detailsOpen = false;
     controls();
+  }
+  function renderRows(result: RecommendationResult) {
     const byId = new Map(result.folders.map((f) => [f.id, f]));
     const rendered: FolderView[] = [];
     if (
@@ -473,7 +491,11 @@ export function mountRecommendations(
       notifyItems(rendered);
     }
   }
-  async function run(deeper: boolean, retry: boolean) {
+  async function run(
+    deeper: boolean,
+    retry: boolean,
+    waitStartedAt = performance.now(),
+  ) {
     if (running || busy || !enabled || excluded) return;
     hasAttempted = true;
     snapshot = undefined;
@@ -494,6 +516,7 @@ export function mountRecommendations(
       ? t("正在进一步理解网页…你也可以手动选目录。")
       : t("正在推荐目录…你也可以直接搜索。");
     try {
+      const requestedAt = performance.now();
       const response = await rpc<{
         requestId?: string;
         result?: RecommendationResult;
@@ -508,7 +531,7 @@ export function mountRecommendations(
         return;
       }
       if (response.result) {
-        render(response.result);
+        render(response.result, waitStartedAt, requestedAt);
         return;
       }
       if (!response.requestId) throw Error(t("推荐未能启动，请重试。"));
@@ -525,7 +548,7 @@ export function mountRecommendations(
             requestId,
           });
           if (version !== attempt) return;
-          if (data.result) render(data.result);
+          if (data.result) render(data.result, waitStartedAt, requestedAt);
           else {
             if (data.preview) renderPreview(data.preview);
             else if (!deeper && data.stage && previewSource === null)
@@ -573,7 +596,7 @@ export function mountRecommendations(
             } else if (msg.type === "result") {
               settled = true;
               closePort();
-              render(msg.result);
+              render(msg.result, waitStartedAt, requestedAt);
             }
           });
           stream.onDisconnect.addListener(() => {
@@ -618,7 +641,7 @@ export function mountRecommendations(
     },
     async connect(
       sid: string,
-      auto = true,
+      autoStartedAt?: number,
       prefetched?: { enabled: boolean; excluded: boolean },
       manualOnly = false,
     ) {
@@ -644,7 +667,8 @@ export function mountRecommendations(
         if (excluded) state.textContent = t("此站点已排除，保留手动收藏。");
         else if (!enabled)
           state.textContent = t("手动收藏免费可用；开启后可自动推荐目录。");
-        else if (auto) await run(false, false);
+        else if (autoStartedAt !== undefined)
+          await run(false, false, autoStartedAt);
         else if (manualOnly)
           state.textContent = t(
             "通过网页悬浮按钮打开，未自动调用 AI；点击「推荐」开始，或通过工具栏图标 / 快捷键打开以自动推荐。",

@@ -33,7 +33,7 @@ _Rendered directly from the extension UI with demo folders and simulated streame
   - **Credential-free JSON backup**: export and import folder descriptions, pinned folders, exclusions, appearance preferences, and non-sensitive model routing — **strictly excluding all API keys**. Version 2 backups match folders by path. Import keeps local site exclusions and adds the sites from the file.
   - **Simplified Chinese & English**: starts in **Simplified Chinese** by default; switchable anytime in the options header.
 
-> **Status:** version **0.1.0** (initial open-source MIT release). Manual bookmarking is completely free. Cloud model calls use your own provider account and may incur charges (local Ollama runs on your own machine). No bundled shared key, free quota, or Chrome Web Store listing yet.
+> **Status:** version **0.1.1**. Manual bookmarking is completely free. Cloud model calls use your own provider account and may incur charges (local Ollama runs on your own machine). No bundled shared key, free quota, or Chrome Web Store listing yet.
 
 ---
 

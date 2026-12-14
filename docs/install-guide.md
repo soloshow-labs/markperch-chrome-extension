@@ -1,6 +1,6 @@
 # MarkPerch · 归签：离线安装包安装与使用指南
 
-版本：**0.1.0**。说明更新：**2026-12-02**。适用于电脑端 Chrome，插件要求 Chrome 134 或更新版本。无需安装 Node.js，也不需要编译源码。包内 `PRIVACY.md` / `PRIVACY.en.md` 说明数据发送范围，`LICENSE` 与 `THIRD_PARTY_NOTICES.md` 是随包许可声明。
+版本：**0.1.1**。说明更新：**2026-12-14**。适用于电脑端 Chrome，插件要求 Chrome 134 或更新版本。无需安装 Node.js，也不需要编译源码。包内 `PRIVACY.md` / `PRIVACY.en.md` 说明数据发送范围，`LICENSE` 与 `THIRD_PARTY_NOTICES.md` 是随包许可声明。
 
 归签帮你把网页放进**自己已有的 Chrome 书签目录**。可以免费手动查找目录，也可以用自己的主流云端模型或本地 Ollama 模型推荐目录；最后由你确认保存。
 

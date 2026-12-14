@@ -2,7 +2,7 @@
 
 English | [简体中文](PRIVACY.md)
 
-Applies to version **0.1.0**. Updated **2026-12-02**.
+Applies to version **0.1.1**. Updated **2026-12-14**.
 
 ## Local-First Defaults
 

@@ -1,6 +1,6 @@
 # MarkPerch: installation and everyday use
 
-Version **0.1.0**. Instructions updated **2026-12-02**. Desktop Chrome 134 or newer is declared. You do not need Node.js or a source build when using the release ZIP.
+Version **0.1.1**. Instructions updated **2026-12-14**. Desktop Chrome 134 or newer is declared. You do not need Node.js or a source build when using the release ZIP.
 
 ## Install
 

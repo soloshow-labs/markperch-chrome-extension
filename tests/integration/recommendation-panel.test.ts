@@ -357,6 +357,8 @@ it("folds retry controls after success while keeping important result notes visi
 });
 
 it("streams stage updates and final results via Port without polling when chrome.runtime.connect is available", async () => {
+  let now = 100;
+  vi.stubGlobal("performance", { now: () => now });
   const calls: any[] = [];
   let push!: (event: unknown) => void;
   vi.stubGlobal("chrome", {
@@ -375,6 +377,7 @@ it("streams stage updates and final results via Port without polling when chrome
       })),
       sendMessage: async (r: any) => {
         calls.push(r);
+        if (r.type === "init") now += 1460;
         const data =
           r.type === "fallback-grant"
             ? { grant: "g", autoRecommend: true }
@@ -412,6 +415,7 @@ it("streams stage updates and final results via Port without polling when chrome
   expect(document.querySelector(".recommendation-card")!.textContent).toContain(
     "正在比较候选目录",
   );
+  now += 840;
   push({
     type: "result",
     result: {
@@ -420,7 +424,7 @@ it("streams stage updates and final results via Port without polling when chrome
       alternatives: [],
       folders: [ai],
       local: [],
-      timings: { total: 420 },
+      timings: { total: 840, first: 330, final: 490 },
     },
   });
   await vi.waitFor(() =>
@@ -429,6 +433,10 @@ it("streams stage updates and final results via Port without polling when chrome
     ).toContain("AI目录"),
   );
   expect(calls.some((c) => c.type === "recommendation-poll")).toBe(false);
+  const detail = document.querySelector("#rec-diagnostics")!;
+  expect(detail.textContent).toContain("面板等待 2.40 秒");
+  expect(detail.textContent).toContain("请求前准备 1.56 秒");
+  expect(detail.textContent).toContain("生成该结果耗时 0.84 秒");
 });
 
 it("deduplicates AI recommendations from recent folders, renders reason/score, and supports Alt+1 shortcut", async () => {
@@ -1191,12 +1199,15 @@ it.each([
 );
 
 it("renders phase timing breakdown inside diagnostics when sub-stage timings are present", async () => {
+  let now = 0;
+  vi.stubGlobal("performance", { now: () => now });
   vi.stubGlobal("chrome", {
     runtime: {
       id: "test",
       onMessage: { addListener() {} },
       openOptionsPage: vi.fn(),
       sendMessage: async (r: any) => {
+        if (r.type === "recommendation-start") now += r.retry ? 1200 : 80;
         const data =
           r.type === "fallback-grant"
             ? { grant: "g", autoRecommend: true }
@@ -1253,10 +1264,25 @@ it("renders phase timing breakdown inside diagnostics when sub-stage timings are
     ).toContain("AI目录"),
   );
   const detail = document.querySelector<HTMLElement>("#rec-diagnostics")!;
-  expect(detail.textContent).toContain("本次推荐耗时 0.92 秒");
+  // An immediate response can reuse a previous result with its original timings.
+  expect(detail.textContent).toContain("面板等待 0.08 秒");
+  expect(detail.textContent).toContain("生成该结果耗时 0.92 秒");
   expect(detail.textContent).toContain("提取 0.04s");
   expect(detail.textContent).toContain("准备 0.02s");
   expect(detail.textContent).toContain("初筛 0.43s");
   expect(detail.textContent).toContain("精排 0.41s");
   expect(detail.textContent).not.toContain("校验");
+
+  now += 10000;
+  [
+    ...document.querySelectorAll<HTMLButtonElement>(
+      ".rec-header-actions button",
+    ),
+  ]
+    .find((button) => button.textContent === "重试")!
+    .click();
+  await vi.waitFor(() =>
+    expect(detail.textContent).toContain("面板等待 1.20 秒"),
+  );
+  expect(detail.textContent).not.toContain("请求前准备");
 });

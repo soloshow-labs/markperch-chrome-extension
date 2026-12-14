@@ -529,6 +529,7 @@ export function mountPanel(root: HTMLElement) {
     preserve = false,
     force = false,
     autoRecommend = false,
+    waitStartedAt = performance.now(),
   } = {}): Promise<boolean> {
     if (cleanedUp || !sessionId) return false;
     pendingSavedBookmark = null;
@@ -629,7 +630,7 @@ export function mountPanel(root: HTMLElement) {
         folderBrowser.focusSearch();
       void recommendation.connect(
         sessionId,
-        allowAutoRecommend && autoRecommend,
+        allowAutoRecommend && autoRecommend ? waitStartedAt : undefined,
         initial.recommendationState,
         !allowAutoRecommend,
       );
@@ -905,7 +906,7 @@ export function mountPanel(root: HTMLElement) {
     onSelectRecommendationSlot: (index) => recommendation.selectByIndex(index),
   });
 
-  async function start(grant: string, rebound = false) {
+  async function start(grant: string, rebound: boolean, waitStartedAt: number) {
     if (cleanedUp) return;
     try {
       const auth = await rpc<{ sessionId: string }>({ type: "redeem", grant });
@@ -927,6 +928,7 @@ export function mountPanel(root: HTMLElement) {
       await reload({
         preserve: !rebound && initial !== null,
         autoRecommend: rebound || initial === null,
+        waitStartedAt,
       });
     } catch (error) {
       if (cleanedUp) return;
@@ -935,7 +937,7 @@ export function mountPanel(root: HTMLElement) {
     }
   }
 
-  async function connect(rebind = false) {
+  async function connect(rebind = false, waitStartedAt = performance.now()) {
     if (cleanedUp) return;
     message(t("连接收藏页面…"));
     loading(true);
@@ -1004,7 +1006,7 @@ export function mountPanel(root: HTMLElement) {
         }
         if (!auth.grant) throw Error(t("会话未建立"));
         allowAutoRecommend = auth.autoRecommend === true;
-        await start(auth.grant, auth.rebound === true);
+        await start(auth.grant, auth.rebound === true, waitStartedAt);
         return;
       } catch (error) {
         if (cleanedUp) return;
@@ -1032,7 +1034,7 @@ export function mountPanel(root: HTMLElement) {
       recommendation.invalidate();
       void recommendation.connect(
         sessionId,
-        false,
+        undefined,
         undefined,
         !allowAutoRecommend,
       );
@@ -1076,5 +1078,6 @@ export function mountPanel(root: HTMLElement) {
   window.addEventListener("pagehide", cleanup, { once: true });
 
   footerBar.setSaveDisabled(true);
-  void connect();
+  // The first automatic request includes navigation and popup initialization.
+  void connect(false, 0);
 }

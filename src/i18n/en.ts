@@ -702,8 +702,11 @@ export const en: Record<string, string> = {
   "AI 推荐未完成。{0}": "AI recommendation incomplete. {0}",
   "模型用量 {0} tokens（计费单位）；{1}/{2} 次请求返回用量。":
     "Model usage: {0} tokens; {1}/{2} requests reported usage.",
-  "本次推荐耗时 {0} 秒。": "This recommendation took {0} seconds.",
-  "本次推荐耗时 {0} 秒（{1}）。": "This recommendation took {0}s ({1}).",
+  "面板等待 {0} 秒。": "Panel wait time: {0}s.",
+  "面板等待 {0} 秒（含请求前准备 {1} 秒）。":
+    "Panel wait time: {0}s (including {1}s before the request).",
+  "生成该结果耗时 {0} 秒。": "Generating this result took {0}s.",
+  "生成该结果耗时 {0} 秒（{1}）。": "Generating this result took {0}s ({1}).",
   "提取 {0}s": "extract {0}s",
   "准备 {0}s": "prep {0}s",
   "分析 {0}s": "analysis {0}s",
